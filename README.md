@@ -17,11 +17,11 @@ ls -ld "$HOME/tugraph-homework/files"
 
 **图 1–2　镜像下载与共享目录**
 
-![下载 TuGraph 4.5.0 镜像](./%E6%88%AA%E5%9B%BE/%E5%9B%BE1_%E4%B8%8B%E8%BD%BDTuGraph%204.5.0%E9%95%9C%E5%83%8F.png)
+![图 1　下载 TuGraph 4.5.0 镜像](./assets/previews/fig-01.png)
 
 *[图 1　下载 TuGraph 4.5.0 镜像](./%E6%88%AA%E5%9B%BE/%E5%9B%BE1_%E4%B8%8B%E8%BD%BDTuGraph%204.5.0%E9%95%9C%E5%83%8F.png)*
 
-![创建本地共享目录](./%E6%88%AA%E5%9B%BE/%E5%9B%BE2_%E5%88%9B%E5%BB%BA%E6%9C%AC%E5%9C%B0%E4%BD%9C%E4%B8%9A%E5%85%B1%E4%BA%AB%E6%96%87%E4%BB%B6%E5%A4%B9.png)
+![图 2　创建本地共享目录](./assets/previews/fig-02.png)
 
 *[图 2　创建本地共享目录](./%E6%88%AA%E5%9B%BE/%E5%9B%BE2_%E5%88%9B%E5%BB%BA%E6%9C%AC%E5%9C%B0%E4%BD%9C%E4%B8%9A%E5%85%B1%E4%BA%AB%E6%96%87%E4%BB%B6%E5%A4%B9.png)*
 
@@ -39,17 +39,17 @@ docker run -d --name tugraph-hw1 \
 docker ps --filter name=tugraph-hw1
 ```
 
-![容器启动命令、运行状态与端口映射](./%E6%88%AA%E5%9B%BE/%E5%9B%BE3_TuGraph%E5%AE%B9%E5%99%A8%E5%90%AF%E5%8A%A8%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81.png)
+![图 3　容器启动命令、运行状态与端口映射](./assets/previews/fig-03.png)
 
 *[图 3　容器启动命令、运行状态与端口映射](./%E6%88%AA%E5%9B%BE/%E5%9B%BE3_TuGraph%E5%AE%B9%E5%99%A8%E5%90%AF%E5%8A%A8%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81.png)*
 
 在浏览器打开 `http://127.0.0.1:7070`，填写数据库连接地址 `bolt://127.0.0.1:7687`，使用 `admin` 账号登录，进入图项目主页。
 
-![TuGraph 本地登录页面](./%E6%88%AA%E5%9B%BE/%E5%9B%BE4_TuGraph%E7%B3%BB%E7%BB%9F%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2.png)
+![图 4　TuGraph 本地登录页面](./assets/previews/fig-04.png)
 
 *[图 4　TuGraph 本地登录页面](./%E6%88%AA%E5%9B%BE/%E5%9B%BE4_TuGraph%E7%B3%BB%E7%BB%9F%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2.png)*
 
-![以管理员账号登录后的图项目主页](./%E6%88%AA%E5%9B%BE/%E5%9B%BE5_%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F%E5%90%8E%E7%9A%84%E5%9B%BE%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5.png)
+![图 5　以管理员账号登录后的图项目主页](./assets/previews/fig-05.png)
 
 *[图 5　以管理员账号登录后的图项目主页](./%E6%88%AA%E5%9B%BE/%E5%9B%BE5_%E7%99%BB%E5%BD%95%E6%88%90%E5%8A%9F%E5%90%8E%E7%9A%84%E5%9B%BE%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5.png)*
 
@@ -67,13 +67,9 @@ docker ps --filter name=tugraph-hw1
 
 先导入人物点和电影点，再导入制作边。两份点文件开头各有两行标签和字段说明，导入时跳过这两行。`produce.csv` 首行即为数据，从第 0 行开始读取。例如，首行 `13,130` 表示人物 13 参与制作电影 130。
 
-![人物与电影之间的制作关系模型](./%E6%88%AA%E5%9B%BE/%E5%9B%BE6_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E6%A8%A1%E5%9E%8B%E5%AE%9A%E4%B9%89.png)
-
-*[图 6　人物与电影之间的制作关系模型](./%E6%88%AA%E5%9B%BE/%E5%9B%BE6_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E6%A8%A1%E5%9E%8B%E5%AE%9A%E4%B9%89.png)*
-
-![produce.csv 的起点和终点映射](./%E6%88%AA%E5%9B%BE/%E5%9B%BE7_produce%E8%BE%B9%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E6%98%A0%E5%B0%84.png)
-
-*[图 7　produce.csv 的起点和终点映射](./%E6%88%AA%E5%9B%BE/%E5%9B%BE7_produce%E8%BE%B9%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E6%98%A0%E5%B0%84.png)*
+| ![图 6　人物与电影之间的制作关系模型](./assets/previews/fig-06.png) | ![图 7　produce.csv 的起点和终点映射](./assets/previews/fig-07.png) |
+| :---: | :---: |
+| [图 6　人物与电影之间的制作关系模型](./%E6%88%AA%E5%9B%BE/%E5%9B%BE6_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E6%A8%A1%E5%9E%8B%E5%AE%9A%E4%B9%89.png) | [图 7　produce.csv 的起点和终点映射](./%E6%88%AA%E5%9B%BE/%E5%9B%BE7_produce%E8%BE%B9%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E6%98%A0%E5%B0%84.png) |
 
 ### 2.2 查询人物与电影的制作关系
 
@@ -85,7 +81,7 @@ RETURN DISTINCT m.title AS title
 ORDER BY title;
 ```
 
-![Peter Jackson 参与制作的三部电影](./%E6%88%AA%E5%9B%BE/%E5%9B%BE13_PeterJackson%E5%8F%82%E4%B8%8E%E5%88%B6%E4%BD%9C%E7%9A%84%E7%94%B5%E5%BD%B1.png)
+![图 13　Peter Jackson 参与制作的三部电影](./assets/previews/fig-13.png)
 
 *[图 13　Peter Jackson 参与制作的三部电影](./%E6%88%AA%E5%9B%BE/%E5%9B%BE13_PeterJackson%E5%8F%82%E4%B8%8E%E5%88%B6%E4%BD%9C%E7%9A%84%E7%94%B5%E5%BD%B1.png)*
 
@@ -97,17 +93,41 @@ MATCH (n) RETURN n;
 
 // 图 9　仅查询人物节点
 MATCH (p:person) RETURN p;
+```
 
+| ![图 8　查询全部节点（部分结果）](./assets/previews/fig-08.png) | ![图 9　按 person 标签查询（部分结果）](./assets/previews/fig-09.png) |
+| :---: | :---: |
+| [图 8　查询全部节点（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE8_%E6%9F%A5%E8%AF%A2%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9.png) | [图 9　按 person 标签查询（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE9_%E6%9F%A5%E8%AF%A2person%E8%8A%82%E7%82%B9.png) |
+
+```cypher
 // 图 10　按姓名查询人物
 MATCH (p:person {name: 'Martin Scorsese'}) RETURN p;
+```
 
+![图 10　按姓名查询 Martin Scorsese](./assets/previews/fig-10.png)
+
+*[图 10　按姓名查询 Martin Scorsese](./%E6%88%AA%E5%9B%BE/%E5%9B%BE10_%E6%8C%89%E5%A7%93%E5%90%8D%E6%9F%A5%E8%AF%A2MartinScorsese.png)*
+
+```cypher
 // 图 11　匹配有向关系
 MATCH path = (a)-[r]->(b) RETURN path;
+```
 
+![图 11　从人物到电影的有向路径](./assets/previews/fig-11.png)
+
+*[图 11　从人物到电影的有向路径](./%E6%88%AA%E5%9B%BE/%E5%9B%BE11_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%85%B3%E7%B3%BB%E8%B7%AF%E5%BE%84.png)*
+
+```cypher
 // 图 12　查询与《王者归来》有关的制作路径
 MATCH path = (:person)-[:produce]->(:movie {title: 'The Lord of the Rings: The Return of the King'})
 RETURN path;
+```
 
+![图 12　Peter Jackson 与《指环王：王者归来》的制作关系](./assets/previews/fig-12.png)
+
+*[图 12　Peter Jackson 与《指环王：王者归来》的制作关系](./%E6%88%AA%E5%9B%BE/%E5%9B%BE12_%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5%E7%9A%84%E5%88%B6%E4%BD%9C%E5%85%B3%E7%B3%BB.png)*
+
+```cypher
 // 图 14　按片名前缀查询电影
 MATCH (m:movie)
 WHERE m.title STARTS WITH 'The Lord of the Rings'
@@ -115,27 +135,7 @@ RETURN m.title AS title
 ORDER BY title;
 ```
 
-![查询全部节点（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE8_%E6%9F%A5%E8%AF%A2%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9.png)
-
-*[图 8　查询全部节点（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE8_%E6%9F%A5%E8%AF%A2%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9.png)*
-
-![按 person 标签查询（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE9_%E6%9F%A5%E8%AF%A2person%E8%8A%82%E7%82%B9.png)
-
-*[图 9　按 person 标签查询（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE9_%E6%9F%A5%E8%AF%A2person%E8%8A%82%E7%82%B9.png)*
-
-![按姓名查询 Martin Scorsese](./%E6%88%AA%E5%9B%BE/%E5%9B%BE10_%E6%8C%89%E5%A7%93%E5%90%8D%E6%9F%A5%E8%AF%A2MartinScorsese.png)
-
-*[图 10　按姓名查询 Martin Scorsese](./%E6%88%AA%E5%9B%BE/%E5%9B%BE10_%E6%8C%89%E5%A7%93%E5%90%8D%E6%9F%A5%E8%AF%A2MartinScorsese.png)*
-
-![从人物到电影的有向路径](./%E6%88%AA%E5%9B%BE/%E5%9B%BE11_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%85%B3%E7%B3%BB%E8%B7%AF%E5%BE%84.png)
-
-*[图 11　从人物到电影的有向路径](./%E6%88%AA%E5%9B%BE/%E5%9B%BE11_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%85%B3%E7%B3%BB%E8%B7%AF%E5%BE%84.png)*
-
-![Peter Jackson 与《指环王：王者归来》的制作关系](./%E6%88%AA%E5%9B%BE/%E5%9B%BE12_%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5%E7%9A%84%E5%88%B6%E4%BD%9C%E5%85%B3%E7%B3%BB.png)
-
-*[图 12　Peter Jackson 与《指环王：王者归来》的制作关系](./%E6%88%AA%E5%9B%BE/%E5%9B%BE12_%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5%E7%9A%84%E5%88%B6%E4%BD%9C%E5%85%B3%E7%B3%BB.png)*
-
-![按片名前缀查询《指环王》系列](./%E6%88%AA%E5%9B%BE/%E5%9B%BE14_%E6%8C%89%E7%89%87%E5%90%8D%E5%89%8D%E7%BC%80%E6%9F%A5%E8%AF%A2%E6%8C%87%E7%8E%AF%E7%8E%8B%E7%B3%BB%E5%88%97.png)
+![图 14　按片名前缀查询《指环王》系列](./assets/previews/fig-14.png)
 
 *[图 14　按片名前缀查询《指环王》系列](./%E6%88%AA%E5%9B%BE/%E5%9B%BE14_%E6%8C%89%E7%89%87%E5%90%8D%E5%89%8D%E7%BC%80%E6%9F%A5%E8%AF%A2%E6%8C%87%E7%8E%AF%E7%8E%8B%E7%B3%BB%E5%88%97.png)*
 
@@ -157,15 +157,11 @@ RETURN p, r, m;
 
 **图 15–16　两个节点的创建结果**
 
-![新建 James Wan 人物节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE15_%E5%88%9B%E5%BB%BAJamesWan%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9.png)
+| ![图 15　新建 James Wan 人物节点](./assets/previews/fig-15.png) | ![图 16　新建《速度与激情 7》电影节点](./assets/previews/fig-16.png) |
+| :---: | :---: |
+| [图 15　新建 James Wan 人物节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE15_%E5%88%9B%E5%BB%BAJamesWan%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9.png) | [图 16　新建《速度与激情 7》电影节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE16_%E5%88%9B%E5%BB%BA%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%BF%80%E6%83%857%E7%94%B5%E5%BD%B1%E8%8A%82%E7%82%B9.png) |
 
-*[图 15　新建 James Wan 人物节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE15_%E5%88%9B%E5%BB%BAJamesWan%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9.png)*
-
-![新建《速度与激情 7》电影节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE16_%E5%88%9B%E5%BB%BA%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%BF%80%E6%83%857%E7%94%B5%E5%BD%B1%E8%8A%82%E7%82%B9.png)
-
-*[图 16　新建《速度与激情 7》电影节点](./%E6%88%AA%E5%9B%BE/%E5%9B%BE16_%E5%88%9B%E5%BB%BA%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%BF%80%E6%83%857%E7%94%B5%E5%BD%B1%E8%8A%82%E7%82%B9.png)*
-
-![James Wan 与《速度与激情 7》之间的 produce 边](./%E6%88%AA%E5%9B%BE/%E5%9B%BE17_%E5%BB%BA%E7%AB%8Bproduce%E5%88%B6%E4%BD%9C%E5%85%B3%E7%B3%BB.png)
+![图 17　James Wan 与《速度与激情 7》之间的 produce 边](./assets/previews/fig-17.png)
 
 *[图 17　James Wan 与《速度与激情 7》之间的 produce 边](./%E6%88%AA%E5%9B%BE/%E5%9B%BE17_%E5%BB%BA%E7%AB%8Bproduce%E5%88%B6%E4%BD%9C%E5%85%B3%E7%B3%BB.png)*
 
@@ -183,11 +179,11 @@ REMOVE p.poster_image
 RETURN p.name AS name, p.poster_image AS poster_image;
 ```
 
-![设置人物图片字段后的值](./%E6%88%AA%E5%9B%BE/%E5%9B%BE18_%E8%AE%BE%E7%BD%AE%E4%BA%BA%E7%89%A9%E5%9B%BE%E7%89%87%E5%B1%9E%E6%80%A7.png)
+![图 18　设置人物图片字段后的值](./assets/previews/fig-18.png)
 
 *[图 18　设置人物图片字段后的值](./%E6%88%AA%E5%9B%BE/%E5%9B%BE18_%E8%AE%BE%E7%BD%AE%E4%BA%BA%E7%89%A9%E5%9B%BE%E7%89%87%E5%B1%9E%E6%80%A7.png)*
 
-![清除图片字段后返回空值](./%E6%88%AA%E5%9B%BE/%E5%9B%BE19_%E6%B8%85%E9%99%A4%E4%BA%BA%E7%89%A9%E5%9B%BE%E7%89%87%E5%B1%9E%E6%80%A7.png)
+![图 19　清除图片字段后返回空值](./assets/previews/fig-19.png)
 
 *[图 19　清除图片字段后返回空值](./%E6%88%AA%E5%9B%BE/%E5%9B%BE19_%E6%B8%85%E9%99%A4%E4%BA%BA%E7%89%A9%E5%9B%BE%E7%89%87%E5%B1%9E%E6%80%A7.png)*
 
@@ -202,13 +198,9 @@ MATCH (p:person {id: 10000})
 RETURN count(p) AS remaining;
 ```
 
-![删除一个人物节点及其一条关联边](./%E6%88%AA%E5%9B%BE/%E5%9B%BE20_%E5%88%A0%E9%99%A4%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%8F%8A%E5%85%B3%E8%81%94%E8%BE%B9.png)
-
-*[图 20　删除一个人物节点及其一条关联边](./%E6%88%AA%E5%9B%BE/%E5%9B%BE20_%E5%88%A0%E9%99%A4%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%8F%8A%E5%85%B3%E8%81%94%E8%BE%B9.png)*
-
-![按人物主键复查，剩余记录数为 0](./%E6%88%AA%E5%9B%BE/%E5%9B%BE21_%E9%AA%8C%E8%AF%81%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%B7%B2%E5%88%A0%E9%99%A4.png)
-
-*[图 21　按人物主键复查，剩余记录数为 0](./%E6%88%AA%E5%9B%BE/%E5%9B%BE21_%E9%AA%8C%E8%AF%81%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%B7%B2%E5%88%A0%E9%99%A4.png)*
+| ![图 20　删除一个人物节点及其一条关联边](./assets/previews/fig-20.png) | ![图 21　按人物主键复查，剩余记录数为 0](./assets/previews/fig-21.png) |
+| :---: | :---: |
+| [图 20　删除一个人物节点及其一条关联边](./%E6%88%AA%E5%9B%BE/%E5%9B%BE20_%E5%88%A0%E9%99%A4%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%8F%8A%E5%85%B3%E8%81%94%E8%BE%B9.png) | [图 21　按人物主键复查，剩余记录数为 0](./%E6%88%AA%E5%9B%BE/%E5%9B%BE21_%E9%AA%8C%E8%AF%81%E4%BA%BA%E7%89%A9%E8%8A%82%E7%82%B9%E5%B7%B2%E5%88%A0%E9%99%A4.png) |
 
 **课件中的路径、排序与统计查询（图 22–25）**
 
@@ -218,17 +210,37 @@ MATCH path = (p:person)-[:produce*1..2]-(n)
 WHERE 2026 - p.born > 30
 RETURN path
 LIMIT 20;
+```
 
+![图 22　匹配一至两跳的制作关系路径（部分结果）](./assets/previews/fig-22.png)
+
+*[图 22　匹配一至两跳的制作关系路径（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE22_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%8F%98%E9%95%BF%E8%B7%AF%E5%BE%84%E6%9F%A5%E8%AF%A2.png)*
+
+```cypher
 // 图 23　统计操作后的节点总数
 MATCH (n) RETURN count(n) AS total;
+```
 
+![图 23　增删操作后的节点总数](./assets/previews/fig-23.png)
+
+*[图 23　增删操作后的节点总数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE23_%E7%BB%9F%E8%AE%A1%E5%9B%BE%E4%B8%AD%E8%8A%82%E7%82%B9%E6%80%BB%E6%95%B0.png)*
+
+```cypher
 // 图 24　按出生年份升序排列
 MATCH (p:person)
 WHERE p.born IS NOT NULL
 RETURN p.name AS name, p.born AS birth_year, p.id AS person_id
 ORDER BY birth_year ASC, person_id ASC
 LIMIT 10;
+```
 
+![图 24　按源数据中的出生年份升序排列（部分结果）](./assets/previews/fig-24.png)
+
+*[图 24　按源数据中的出生年份升序排列（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE24_%E6%8C%89%E5%87%BA%E7%94%9F%E5%B9%B4%E4%BB%BD%E6%8E%92%E5%BA%8F.png)*
+
+图 24 中多条记录的出生年为 `1000`，与源文件一致。这些异常值会影响年龄估算和出生年份排名。
+
+```cypher
 // 图 25　查询参与制作超过两部电影的人物
 MATCH (p:person)-[:produce]->(m:movie)
 WITH p.id AS person_id, p.name AS name, count(DISTINCT m.id) AS movieCount
@@ -238,21 +250,7 @@ ORDER BY movieCount DESC, person_id ASC
 LIMIT 10;
 ```
 
-![匹配一至两跳的制作关系路径（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE22_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%8F%98%E9%95%BF%E8%B7%AF%E5%BE%84%E6%9F%A5%E8%AF%A2.png)
-
-*[图 22　匹配一至两跳的制作关系路径（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE22_%E4%BA%BA%E7%89%A9%E4%B8%8E%E7%94%B5%E5%BD%B1%E7%9A%84%E5%8F%98%E9%95%BF%E8%B7%AF%E5%BE%84%E6%9F%A5%E8%AF%A2.png)*
-
-![增删操作后的节点总数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE23_%E7%BB%9F%E8%AE%A1%E5%9B%BE%E4%B8%AD%E8%8A%82%E7%82%B9%E6%80%BB%E6%95%B0.png)
-
-*[图 23　增删操作后的节点总数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE23_%E7%BB%9F%E8%AE%A1%E5%9B%BE%E4%B8%AD%E8%8A%82%E7%82%B9%E6%80%BB%E6%95%B0.png)*
-
-![按源数据中的出生年份升序排列（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE24_%E6%8C%89%E5%87%BA%E7%94%9F%E5%B9%B4%E4%BB%BD%E6%8E%92%E5%BA%8F.png)
-
-*[图 24　按源数据中的出生年份升序排列（部分结果）](./%E6%88%AA%E5%9B%BE/%E5%9B%BE24_%E6%8C%89%E5%87%BA%E7%94%9F%E5%B9%B4%E4%BB%BD%E6%8E%92%E5%BA%8F.png)*
-
-图 24 中多条记录的出生年为 `1000`，与源文件一致。这些异常值会影响年龄估算和出生年份排名。
-
-![按人物统计参与制作的电影数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE25_%E5%8F%82%E4%B8%8E%E5%88%B6%E4%BD%9C%E8%B6%85%E8%BF%87%E4%B8%A4%E9%83%A8%E7%94%B5%E5%BD%B1%E7%9A%84%E4%BA%BA%E7%89%A9.png)
+![图 25　按人物统计参与制作的电影数](./assets/previews/fig-25.png)
 
 *[图 25　按人物统计参与制作的电影数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE25_%E5%8F%82%E4%B8%8E%E5%88%B6%E4%BD%9C%E8%B6%85%E8%BF%87%E4%B8%A4%E9%83%A8%E7%94%B5%E5%BD%B1%E7%9A%84%E4%BA%BA%E7%89%A9.png)*
 
@@ -270,6 +268,6 @@ ORDER BY producer_count DESC, movie_id ASC;
 
 本次数据中共有 **7 部电影**满足条件，每部均关联 **3 位不同的制作人**。其中包括《云图》、《指环王》三部曲和《复仇者联盟》。
 
-![至少有三位不同制作人的电影及人数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE26_%E8%87%B3%E5%B0%91%E6%9C%89%E4%B8%89%E4%BD%8D%E5%88%B6%E4%BD%9C%E4%BA%BA%E7%9A%84%E7%94%B5%E5%BD%B1.png)
+![图 26　至少有三位不同制作人的电影及人数](./assets/previews/fig-26.png)
 
 *[图 26　至少有三位不同制作人的电影及人数](./%E6%88%AA%E5%9B%BE/%E5%9B%BE26_%E8%87%B3%E5%B0%91%E6%9C%89%E4%B8%89%E4%BD%8D%E5%88%B6%E4%BD%9C%E4%BA%BA%E7%9A%84%E7%94%B5%E5%BD%B1.png)*
